@@ -4,7 +4,7 @@ import json
 def convertir_usd(montant, devise):
     """Fetches USD -> devise rate and returns (resultat, taux) or (None, None)."""
     devise = devise.upper().strip()
-     url=f"https://api.frankfurter.dev/v1/latest?base=USD&symbols={devise}"
+    url=f"https://api.frankfurter.dev/v1/latest?base=USD&symbols={devise}"
 
     try:
         with urllib.request.urlopen(url, timeout=5) as response:
